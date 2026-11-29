@@ -107,8 +107,8 @@ pi
 | Gemini 3.6 Flash | Gemini | Text + Image | 1.0M | 66K | $0.75 | $3.75 |
 | Gemini 3.7 Flash | Gemini | Text + Image | 1.0M | 66K | $0.75 | $3.75 |
 | Gemini 3.8 Flash | Gemini | Text + Image | 1.0M | 66K | $0.75 | $3.75 |
-| Gemini 4 Argon | Gemini | Text + Image | 1.0M | 66K | $2.00 | $10.00 |
-| Gemini 4 Carbon | Gemini | Text + Image | 1.0M | 66K | $2.00 | $10.00 |
+| Gemini 4 Argon | Gemini | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
+| Gemini 4 Carbon | Gemini | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
 | Gemini 4 Hydrogen | Gemini | Text + Image | 1.0M | 66K | $1.50 | $7.50 |
 | Gemini 4 Neon | Gemini | Text + Image | 1.0M | 66K | $3.00 | $15.00 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $0.56 | $1.76 |
