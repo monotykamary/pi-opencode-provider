@@ -1,33 +1,4 @@
 {
-  "glm-5.3-flash-free": {
-    "id": "glm-5.3-flash-free",
-    "name": "GLM-5.3-Flash Free",
-    "api": "openai-completions",
-    "baseUrl": "https://opencode.ai/zen/v1",
-    "reasoning": true,
-    "thinkingLevelMap": {
-      "off": null,
-      "minimal": null,
-      "low": "low",
-      "medium": null,
-      "high": "high",
-      "xhigh": null,
-      "max": "max"
-    },
-    "input": [
-      "text",
-      "image"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 200000,
-    "maxTokens": 32000,
-    "deprecatedAt": "2026-11-18T07:06:30.319Z"
-  },
   "glm-5": {
     "id": "glm-5",
     "name": "GLM-5",
@@ -260,5 +231,33 @@
     "contextWindow": 262144,
     "maxTokens": 262144,
     "deprecatedAt": "2026-12-01T15:48:43.883Z"
+  },
+  "beam-free": {
+    "id": "beam-free",
+    "name": "Beam Free",
+    "api": "openai-completions",
+    "baseUrl": "https://opencode.ai/zen/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": "low",
+      "medium": "medium",
+      "high": "high",
+      "xhigh": "xhigh",
+      "max": "max"
+    },
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-02T21:21:10.655Z"
   }
 }
