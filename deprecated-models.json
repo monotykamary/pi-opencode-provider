@@ -86,5 +86,25 @@
     "contextWindow": 1048576,
     "maxTokens": 131072,
     "deprecatedAt": "2026-12-02T21:21:10.655Z"
+  },
+  "claude-sonnet-4-5": {
+    "id": "claude-sonnet-4-5",
+    "name": "Claude Sonnet 4.5",
+    "api": "anthropic-messages",
+    "baseUrl": "https://opencode.ai/zen",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 3,
+      "output": 15,
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75
+    },
+    "contextWindow": 1000000,
+    "maxTokens": 64000,
+    "deprecatedAt": "2026-12-08T10:45:47.749Z"
   }
 }
