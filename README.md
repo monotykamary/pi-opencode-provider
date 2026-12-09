@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **87+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **89+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -154,6 +154,7 @@ pi
 | MiniMax-M3 | Completions | Text + Image | 512K | 128K | $0.30 | $1.20 |
 | Mistral Large 4 | Completions | Text + Image | 524K | 262K | $0.68 | $2.09 |
 | Muse Ember 1.0 | Responses | Text + Image | 1.0M | 270K | $0.10 | $0.50 |
+| Muse Ember 1.1 Free | Responses | Text + Image | 1.0M | 270K | — | — |
 | Muse Spark 1.2 | Responses | Text + Image | 1.0M | 131K | $1.25 | $4.25 |
 | Muse Spark 1.3 | Responses | Text + Image | 1.0M | 131K | $1.25 | $4.25 |
 | Muse Wonder | Responses | Text + Image | 1.0M | 131K | $4.00 | $20.00 |
@@ -163,6 +164,7 @@ pi
 | Qwen3.6 Plus | Anthropic | Text + Image | 262K | 66K | $0.50 | $3.00 |
 | Qwen3.8 Flash | Anthropic | Text + Image | 1.0M | 131K | $0.15 | $0.47 |
 | Qwen3.8 Max | Completions | Text + Image | 262K | 131K | $2.00 | $6.00 |
+| Qwen3.8 Omni Flash | Completions | Text + Image | 1.0M | 131K | $0.11 | $0.38 |
 | Seaglass Alpha Free | Completions | Text | 1.0M | 131K | — | — |
 | SubQ Savant 1.4 Free | Responses | Text + Image | 4.2M | 4.2M | — | — |
 | Tidepool Alpha Free | Completions | Text | 1.0M | 131K | — | — |
