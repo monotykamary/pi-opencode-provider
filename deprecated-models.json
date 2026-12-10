@@ -66,5 +66,33 @@
     "contextWindow": 1000000,
     "maxTokens": 64000,
     "deprecatedAt": "2026-12-08T10:45:47.749Z"
+  },
+  "flint-40b-free": {
+    "id": "flint-40b-free",
+    "name": "Flint 40B Free",
+    "api": "openai-completions",
+    "baseUrl": "https://opencode.ai/zen/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": "low",
+      "medium": "medium",
+      "high": "high",
+      "xhigh": "xhigh",
+      "max": "max"
+    },
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 262144,
+    "maxTokens": 65536,
+    "deprecatedAt": "2026-12-10T14:14:31.666Z"
   }
 }

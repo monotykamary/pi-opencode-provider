@@ -100,7 +100,7 @@ pi
 | DeepSeek V4.1 Flash 1017 | Completions | Text + Image | 1.0M | 384K | $0.12 | $0.48 |
 | DeepSeek V4.1 Flash Free | Completions | Text + Image | 200K | 32K | — | — |
 | DeepSeek V4.1 Flash Ultra Fast | Completions | Text + Image | 1.0M | 384K | $1.20 | $4.80 |
-| Flint 40B Free | Completions | Text | 262K | 66K | — | — |
+| Flint 1.1 Free | Completions | Text | 262K | 262K | — | — |
 | Gemini 3 Pro | Gemini | Text + Image | 1.0M | 66K | $1.25 | $10.00 |
 | Gemini 3.5 Flash | Gemini | Text + Image | 1.0M | 66K | $1.50 | $9.00 |
 | Gemini 3.5 Flash Lite | Gemini | Text + Image | 1.0M | 66K | $0.30 | $2.50 |
