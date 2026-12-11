@@ -94,5 +94,34 @@
     "contextWindow": 262144,
     "maxTokens": 65536,
     "deprecatedAt": "2026-12-10T14:14:31.666Z"
+  },
+  "tinsel-alpha-free": {
+    "id": "tinsel-alpha-free",
+    "name": "Tinsel Alpha Free",
+    "api": "openai-responses",
+    "baseUrl": "https://opencode.ai/zen/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": null,
+      "medium": null,
+      "high": null,
+      "xhigh": null,
+      "max": "max"
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 524288,
+    "deprecatedAt": "2026-12-11T14:50:25.321Z"
   }
 }
