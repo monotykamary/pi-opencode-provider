@@ -139,6 +139,7 @@ pi
 | GPT-6.1 Sol | Responses | Text + Image | 1.1M | 128K | $2.00 | $10.00 |
 | GPT-6.2 Astra | Responses | Text + Image | 1.1M | 128K | $8.00 | $40.00 |
 | GPT-6.2 Sol | Responses | Text + Image | 1.1M | 128K | $2.00 | $10.00 |
+| GPT-6.3 Astra | Responses | Text + Image | 1.1M | 128K | $8.00 | $40.00 |
 | Grok 4.5 | Responses | Text + Image | 500K | 500K | $2.00 | $6.00 |
 | Grok 4.6 | Responses | Text + Image | 500K | 500K | $2.00 | $6.00 |
 | Grok 4.7 | Responses | Text + Image | 500K | 500K | $2.00 | $6.00 |
@@ -165,7 +166,6 @@ pi
 | Qwen3.8 Flash | Anthropic | Text + Image | 1.0M | 131K | $0.15 | $0.47 |
 | Qwen3.8 Max | Completions | Text + Image | 262K | 131K | $2.00 | $6.00 |
 | Qwen3.8 Omni Flash | Completions | Text + Image | 1.0M | 131K | $0.11 | $0.38 |
-| Seaglass Alpha Free | Completions | Text | 1.0M | 131K | — | — |
 | SubQ Savant 1.4 Free | Responses | Text + Image | 4.2M | 4.2M | — | — |
 | Tidepool Alpha Free | Completions | Text | 1.0M | 131K | — | — |
 *Costs are per million tokens. Prices subject to change - check [opencode.ai](https://opencode.ai) for current pricing.*
