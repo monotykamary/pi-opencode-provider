@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **88+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **89+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -97,9 +97,10 @@ pi
 | Claude Sonnet 5 | Anthropic | Text + Image | 1.0M | 128K | $2.00 | $10.00 |
 | Claude Sonnet 5.5 | Anthropic | Text + Image | 1.0M | 128K | $2.00 | $10.00 |
 | DeepSeek V4 Pro | Completions | Text | 1.0M | 384K | $1.74 | $3.48 |
-| DeepSeek V4.1 Flash 1017 | Completions | Text + Image | 1.0M | 384K | $0.12 | $0.48 |
-| DeepSeek V4.1 Flash Free | Completions | Text + Image | 200K | 32K | — | — |
-| DeepSeek V4.1 Flash Ultra Fast | Completions | Text + Image | 1.0M | 384K | $1.20 | $4.80 |
+| DeepSeek V4.1 Flash 1214 | Completions | Text + Image | 1.0M | 384K | $0.12 | $0.48 |
+| DeepSeek V4.1 Flash 1214 Fast | Completions | Text + Image | 1.0M | 384K | $0.60 | $2.40 |
+| DeepSeek V4.1 Flash 1214 Free | Completions | Text + Image | 200K | 32K | — | — |
+| DeepSeek V4.1 Flash 1214 Ultra Fast | Completions | Text + Image | 1.0M | 384K | $1.20 | $4.80 |
 | Flint 1.1 Free | Completions | Text | 262K | 262K | — | — |
 | Gemini 3 Pro | Gemini | Text + Image | 1.0M | 66K | $1.25 | $10.00 |
 | Gemini 3.5 Flash | Gemini | Text + Image | 1.0M | 66K | $1.50 | $9.00 |
