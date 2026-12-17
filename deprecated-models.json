@@ -1,32 +1,4 @@
 {
-  "beam-free": {
-    "id": "beam-free",
-    "name": "Beam Free",
-    "api": "openai-completions",
-    "baseUrl": "https://opencode.ai/zen/v1",
-    "reasoning": true,
-    "thinkingLevelMap": {
-      "off": null,
-      "minimal": null,
-      "low": "low",
-      "medium": "medium",
-      "high": "high",
-      "xhigh": "xhigh",
-      "max": "max"
-    },
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 131072,
-    "deprecatedAt": "2026-12-02T21:21:10.655Z"
-  },
   "claude-sonnet-4-5": {
     "id": "claude-sonnet-4-5",
     "name": "Claude Sonnet 4.5",
