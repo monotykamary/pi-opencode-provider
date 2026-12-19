@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **88+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **90+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -112,6 +112,7 @@ pi
 | Gemini 4 Carbon | Gemini | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
 | Gemini 4 Hydrogen | Gemini | Text + Image | 1.0M | 66K | $1.50 | $7.50 |
 | Gemini 4 Neon | Gemini | Text + Image | 1.0M | 66K | $3.00 | $15.00 |
+| Gemini Helium | Gemini | Text + Image | 1.0M | 66K | $1.50 | $7.50 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $0.56 | $1.76 |
 | GLM-5.3-Flash | Completions | Text + Image | 1.0M | 131K | $0.15 | $0.50 |
 | GPT-5 | Responses | Text + Image | 400K | 128K | $1.07 | $8.50 |
@@ -156,6 +157,7 @@ pi
 | MiniMax-M3 | Completions | Text + Image | 512K | 128K | $0.30 | $1.20 |
 | Mistral Large 4 | Completions | Text + Image | 524K | 262K | $0.68 | $2.09 |
 | Muse Ember 1.0 | Responses | Text + Image | 1.0M | 270K | $0.10 | $0.50 |
+| Muse Ember 1.1 | Responses | Text + Image | 1.0M | 270K | $0.07 | $0.35 |
 | Muse Ember 1.1 Free | Responses | Text + Image | 1.0M | 270K | — | — |
 | Muse Spark 1.2 | Responses | Text + Image | 1.0M | 131K | $1.25 | $4.25 |
 | Muse Spark 1.3 | Responses | Text + Image | 1.0M | 131K | $1.25 | $4.25 |
