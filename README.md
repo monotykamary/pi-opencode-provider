@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **90+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **92+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -114,6 +114,7 @@ pi
 | Gemini 4 Neon | Gemini | Text + Image | 1.0M | 66K | $3.00 | $15.00 |
 | Gemini Helium | Gemini | Text + Image | 1.0M | 66K | $1.50 | $7.50 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $0.56 | $1.76 |
+| GLM-5.3 Fast | Completions | Text | 1.0M | 131K | $2.80 | $8.80 |
 | GLM-5.3-Flash | Completions | Text + Image | 1.0M | 131K | $0.15 | $0.50 |
 | GPT-5 | Responses | Text + Image | 400K | 128K | $1.07 | $8.50 |
 | GPT-5 Codex | Responses | Text + Image | 400K | 128K | $1.07 | $8.50 |
@@ -151,6 +152,7 @@ pi
 | Iceman Free | Completions | Text | 262K | 131K | — | — |
 | Kimi K3 | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
+| Kimi K3.1 Pro Fast | Completions | Text + Image | 1.0M | 1.0M | $4.00 | $20.00 |
 | MiMo-V2.6-Flash Free | Completions | Text + Image | 200K | 32K | — | — |
 | MiniMax-M2.5 | Completions | Text | 205K | 131K | $0.30 | $1.20 |
 | MiniMax-M2.7 | Completions | Text | 205K | 131K | $0.30 | $1.20 |
