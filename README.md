@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **92+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **95+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -148,12 +148,14 @@ pi
 | Grok 4.7 | Responses | Text + Image | 500K | 500K | $2.00 | $6.00 |
 | Grok Build 0.1 | Completions | Text + Image | 256K | 256K | $1.00 | $2.00 |
 | Grok Code | Completions | Text + Image | 256K | 256K | $1.00 | $2.00 |
+| Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
 | Hy4 flash Free | Completions | Text + Image | 1.0M | 66K | — | — |
 | Iceman Free | Completions | Text | 262K | 131K | — | — |
 | Kimi K3 | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
 | Kimi K3.1 Pro Fast | Completions | Text + Image | 1.0M | 1.0M | $4.00 | $20.00 |
 | MiMo-V2.6-Flash Free | Completions | Text + Image | 200K | 32K | — | — |
+| MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 524K | $0.15 | $0.60 |
 | MiniMax-M2.5 | Completions | Text | 205K | 131K | $0.30 | $1.20 |
 | MiniMax-M2.7 | Completions | Text | 205K | 131K | $0.30 | $1.20 |
 | MiniMax-M3 | Completions | Text + Image | 512K | 128K | $0.30 | $1.20 |
@@ -165,6 +167,7 @@ pi
 | Muse Spark 1.3 | Responses | Text + Image | 1.0M | 131K | $1.25 | $4.25 |
 | Muse Wonder | Responses | Text + Image | 1.0M | 131K | $4.00 | $20.00 |
 | Nemotron 3.5 Lightning Free | Completions | Text | 262K | 262K | — | — |
+| Nemotron 3.5 Super VL | Completions | Text + Image | 262K | 262K | $0.15 | $0.50 |
 | Nemotron 3.5 Super VL Free | Completions | Text + Image | 1.0M | 131K | — | — |
 | Qwen3.5 Plus | Anthropic | Text + Image | 262K | 66K | $0.20 | $1.20 |
 | Qwen3.6 Plus | Anthropic | Text + Image | 262K | 66K | $0.50 | $3.00 |
