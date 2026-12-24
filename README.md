@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **97+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **96+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -151,7 +151,7 @@ pi
 | Grok Build 0.1 | Completions | Text + Image | 256K | 256K | $1.00 | $2.00 |
 | Grok Code | Completions | Text + Image | 256K | 256K | $1.00 | $2.00 |
 | Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
-| Hy4 flash Free | Completions | Text + Image | 1.0M | 66K | — | — |
+| Hy4.1 flash Free | Completions | Text + Image | 1.0M | 66K | — | — |
 | Iceman Free | Completions | Text | 262K | 131K | — | — |
 | Kimi K3 | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
@@ -176,7 +176,6 @@ pi
 | Qwen3.8 Flash | Anthropic | Text + Image | 1.0M | 131K | $0.15 | $0.47 |
 | Qwen3.8 Max | Completions | Text + Image | 262K | 131K | $2.00 | $6.00 |
 | Qwen3.8 Omni Flash | Completions | Text + Image | 1.0M | 131K | $0.11 | $0.38 |
-| SubQ Savant 1.4 Free | Responses | Text + Image | 4.2M | 4.2M | — | — |
 *Costs are per million tokens. Prices subject to change - check [opencode.ai](https://opencode.ai) for current pricing.*
 
 ## Usage
