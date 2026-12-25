@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **96+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
+- **98+ AI Models** including GPT-5.x Codex, Claude Opus/Sonnet/Haiku, Gemini 3.x, GLM, MiniMax, Kimi K2.5, and more
 - **Multi-API Support** — uses the correct API protocol per model (Anthropic, OpenAI Responses, OpenAI Completions, Gemini)
 - **Cost Tracking** with per-model pricing for budget management
 - **Reasoning Models** with thinking level maps for proper effort control
@@ -170,12 +170,14 @@ pi
 | Muse Wonder | Responses | Text + Image | 1.0M | 131K | $4.00 | $20.00 |
 | Nemotron 3.5 Lightning Free | Completions | Text | 262K | 262K | — | — |
 | Nemotron 3.5 Super VL | Completions | Text + Image | 262K | 262K | $0.15 | $0.50 |
-| Nemotron 3.5 Super VL Free | Completions | Text + Image | 1.0M | 131K | — | — |
+| Nemotron 3.5 Super VL Free | Completions | Text | 1.0M | 131K | — | — |
 | Qwen3.5 Plus | Anthropic | Text + Image | 262K | 66K | $0.20 | $1.20 |
 | Qwen3.6 Plus | Anthropic | Text + Image | 262K | 66K | $0.50 | $3.00 |
 | Qwen3.8 Flash | Anthropic | Text + Image | 1.0M | 131K | $0.15 | $0.47 |
 | Qwen3.8 Max | Completions | Text + Image | 262K | 131K | $2.00 | $6.00 |
 | Qwen3.8 Omni Flash | Completions | Text + Image | 1.0M | 131K | $0.11 | $0.38 |
+| SubQ Savant 1.4 | Responses | Text + Image | 4.2M | 4.2M | $0.10 | $0.50 |
+| SubQ Savant 1.5 | Responses | Text + Image | 4.2M | 4.2M | $0.10 | $0.50 |
 *Costs are per million tokens. Prices subject to change - check [opencode.ai](https://opencode.ai) for current pricing.*
 
 ## Usage
