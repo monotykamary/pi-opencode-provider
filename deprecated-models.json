@@ -55,5 +55,62 @@
     "contextWindow": 4194304,
     "maxTokens": 4194304,
     "deprecatedAt": "2026-12-24T05:50:30.512Z"
+  },
+  "kimi-k3.1-pro-fast": {
+    "id": "kimi-k3.1-pro-fast",
+    "name": "Kimi K3.1 Pro Fast",
+    "api": "openai-completions",
+    "baseUrl": "https://opencode.ai/zen/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": "low",
+      "medium": null,
+      "high": "high",
+      "xhigh": null,
+      "max": "max"
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.4,
+      "cacheWrite": 4
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 1048576,
+    "deprecatedAt": "2026-12-31T05:58:56.584Z"
+  },
+  "glm-5.3-fast": {
+    "id": "glm-5.3-fast",
+    "name": "GLM-5.3 Fast",
+    "api": "openai-completions",
+    "baseUrl": "https://opencode.ai/zen/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": "low",
+      "medium": null,
+      "high": "high",
+      "xhigh": null,
+      "max": "max"
+    },
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 2.8,
+      "output": 8.8,
+      "cacheRead": 0.52,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1000000,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-31T05:58:56.584Z"
   }
 }
