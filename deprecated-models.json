@@ -1,32 +1,4 @@
 {
-  "tidepool-alpha-free": {
-    "id": "tidepool-alpha-free",
-    "name": "Tidepool Alpha Free",
-    "api": "openai-completions",
-    "baseUrl": "https://opencode.ai/zen/v1",
-    "reasoning": true,
-    "thinkingLevelMap": {
-      "off": null,
-      "minimal": "minimal",
-      "low": "low",
-      "medium": "medium",
-      "high": "high",
-      "xhigh": "xhigh",
-      "max": "max"
-    },
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 131072,
-    "deprecatedAt": "2026-12-18T04:59:48.444Z"
-  },
   "subq-savant-1.4-free": {
     "id": "subq-savant-1.4-free",
     "name": "SubQ Savant 1.4 Free",
